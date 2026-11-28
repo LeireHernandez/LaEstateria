@@ -1,14 +1,14 @@
-// Revista nº 3 · Hola Vs Bonjour
+// Revista nº 4 · Hola Vs Bonjour
 window.REVISTAS=window.REVISTAS||[];
 window.REVISTAS.push({
-  num:3,
+  num:4,
   date:"2026-11-28",
   title:"Hola Vs Bonjour",
   color:"#5b6b3a",
   html:`
 <!-- 1 PORTADA -->
 <div class="leaf"><div class="pg cover" style="background:#5b6b3a">
-<div class="top"><span>NÚMERO 3 · NOVIEMBRE 2026</span><span>EDICIÓN BILINGÜE</span></div>
+<div class="top"><span>NÚMERO 4 · NOVIEMBRE 2026</span><span>EDICIÓN BILINGÜE</span></div>
 <h1>Hola<br>Vs<br>Bonjour.</h1><em>Un duelo de idiomas con drama incluido.</em>
 <div class="lab">EN ESTE NÚMERO</div>
 <ul><li>Tres medicamentos y una regla de 20 días</li><li>Leire estudia francés (Hugo, tiembla)</li><li>Corazón: el chico de la resi</li><li>Hinge: la secuela</li><li>¿Drama entre Leire y Hugo?</li><li>Trenes, certificados y un calendario de Adviento</li><li>Buscaminas</li></ul>
