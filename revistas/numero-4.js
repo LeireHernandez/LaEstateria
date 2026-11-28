@@ -57,7 +57,7 @@ window.REVISTAS.push({
 <div class="leaf"><div class="pg">
 <p class="k">Corazón</p><h2>El chico de la residencia</h2><p class="sub">Una historia de amigas insistentes</p>
 <p>En su momento, un <b>chico de la residencia de Eibar</b> preguntó por mí, pero yo estaba saliendo con mi ex, así que <b>no pasó nada</b>. Fin de la historia... hasta hace poco.</p>
-<p>No sé cómo, entre mis amigas y él volvió a salir el tema y le comentaron que estaba soltera. Él dijo que <b>no le importaría conocerme</b>. Mis amigas me lo propusieron y les dije que no. A la semana me lo dijeron de nuevo y les dije que <b>no estaba ready para estar con nadie</b>. Mis amigas entonces hicieron lo que toda persona racional hubiese hecho en esas circustancias. ¿Darse por vencidas? No. Insistir. Me dijeron que quedar una vez no suponía nada</b>. Y al final acepté.</p>
+<p>No sé cómo, entre mis amigas y él volvió a salir el tema y le comentaron que estaba soltera. Él dijo que <b>no le importaría conocerme</b>. Mis amigas me lo propusieron y les dije que no. A la semana me lo dijeron de nuevo y les dije que <b>no estaba ready para estar con nadie</b>. Mis amigas entonces hicieron lo que toda persona racional hubiese hecho en esas circustancias. ¿Darse por vencidas? No. Insistir. Me dijeron que quedar una vez no suponía nada. Y al final acepté.</p>
 <h3>La cita</h3>
 <p>Quedé con él <b>este viernes pasado</b>. Fue guay, es un chico majo y me reí mucho. No sé si tenemos mucho en común, porque fue <b>superrespetuoso</b> y a mí me gusta que me vacilen. Aunque lo bueno es que me he hecho un amigo para ir al monte.</p>
 <div class="box"><b>Resultado</b>1 amigo nuevo para ir al monte.</div>
