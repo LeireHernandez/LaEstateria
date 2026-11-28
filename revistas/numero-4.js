@@ -109,7 +109,7 @@ window.REVISTAS.push({
 <div class="mines" data-puzzle="mines"></div>
 <div><button class="pz">Modo bandera: no</button><button class="pz">Reiniciar</button></div>
 <p class="small mmsg"></p>
-<p class="small">La primera casilla que toques siempre es segura. La segunda ya depende de ti (y de Hugo).</p>
+<p class="small">La primera casilla que toques siempre es segura.</p>
 <div class="num">0</div></div></div>
 
 <!-- 9 CONTRAPORTADA -->
