@@ -100,7 +100,8 @@ window.REVISTAS.push({
 <h3>Datos curiosos</h3>
 <p>Leire se ha comprado un <b>calendario de Adviento</b>. Está muy ilusionada, porque le gustan mucho las Navidades. Informará, como todos los años, de la forma que tiene la chocolatina de cada día a sus amigos. Menudo privilegio tienen sus amistades.</p>
 <p>Y, para los amantes de los coches, os informamos que en el centro comercial Garbera han puesto un tesla todo raro y futurista, y te puedes montar en él si haces una cola kiloMetrika (¿Pillas el chiste?).</p>
-<p><b>ÚLTIMA NOTICIA:</b> Los padres de Leire sí que se irán de vacaciones este puente. Por si Hugo quiere venir a ver la Bella y la Bestia.</p>
+<h3>Última noticia</h3>
+<p>Los padres de Leire sí que se irán de vacaciones este puente. Por si Hugo quiere venir a ver la Bella y la Bestia.</p>
 <div class="ad"><p class="k">Invitación oficial</p><strong>Chocolate caliente con churros</strong>Leire invita a Hugo, algún día que tenga libre. Si es que, esta vez, no está ocupado.<br><small>*Oferta sujeta a disponibilidad de agenda de un francés.</small></div>
 <div class="num">0</div></div></div>
 
