@@ -1,4 +1,4 @@
-const CACHE = 'revista-v3';
+const CACHE = 'revista-v4';
 
 self.addEventListener('install', function () {
   self.skipWaiting();
