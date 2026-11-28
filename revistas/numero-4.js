@@ -97,7 +97,7 @@ window.REVISTAS.push({
 <p>Leire <b>sigue en busca de trabajo</b> y está <b>prosperando en una de las solicitudes</b>. Mientras tanto, en su trabajo actual le han dicho de ir de <b>excursión a CAF, en Beasain, a ver trenes</b>.</p>
 <p>Esta semana ha tenido que meter <b>7 horas más de las que le tocaban</b> para hacer cursos y sacarse certificados, para poder acceder a las instalaciones. Y encima ha tenido que <b>chivar los resultados de los exámenes a su jefe</b>. Todo esto ha hecho que Leire no tenga mucho que contar esta semana.</p>
 <p>Leire también ha ido al banco a abrirse una <b>cuenta de ahorro vivienda</b>. ¿Significa esto que podrá ser la orgullosa propietaria de una vivienda llena de juegos de mesa, calcetines y zapatillas de casa raras y tazas curiosas en los próximos años? Esperemos que sí.</p>
-<h3>Dato curioso</h3>
+<h3>Datos curiosos</h3>
 <p>Leire se ha comprado un <b>calendario de Adviento</b>. Está muy ilusionada, porque le gustan mucho las Navidades. Informará, como todos los años, de la forma que tiene la chocolatina de cada día a sus amigos. Menudo privilegio tienen sus amistades.</p>
 <p>Y, para los amantes de los coches, os informamos que en el centro comercial Garbera han puesto un tesla todo raro y futurista, y te puedes montar en él si haces una cola kiloMetrika (¿Pillas el chiste?).</p>
 <p><b>ÚLTIMA NOTICIA:</b> Los padres de Leire sí que se irán de vacaciones este puente. Por si Hugo quiere venir a ver la Bella y la Bestia.</p>
