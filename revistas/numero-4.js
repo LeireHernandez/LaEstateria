@@ -38,7 +38,7 @@ window.REVISTAS.push({
 <h3>La preocupación de la semana</h3>
 <p>Me preocupa que, cuando se me pase todo lo malo, sea <b>tan perfecta</b> que la gente me vea <b>inalcanzable</b> o se muera de la <b>envidia</b>. Ya lo dijimos: maravillosa hoy, más maravillosa mañana. Pido comprensión al público.</p>
 <blockquote>«Un problema de lujo para una paciente de lujo.»<span>Comité de Evaluación de Leire (un único miembro: Leire)</span></blockquote>
-<div class="ad"><p class="k">Publicidad</p><strong>Pastilleros «Lunes a Domingo»</strong>Para quien toma tres cosas al día y no se acuerda de ninguna. Incluye alarma.</div>
+<div class="ad"><p class="k">Publicidad</p><strong>Pastilleros "De Lunes a Domingo"</strong>Para quien toma tres cosas al día y no se acuerda de ninguna. Incluye alarma.</div>
 <div class="num">0</div></div></div>
 
 <!-- 3 FRANCES -->
