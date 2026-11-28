@@ -74,7 +74,7 @@ window.REVISTAS.push({
 <div class="box"><b>Objetivo 2</b>Actualizar el perfil, que me contó alguien una vez que tengo fotos raras.</div>
 <div class="box"><b>Objetivo 3</b>Intentar ser un poco más simpática por escrito, que al parecer asusto un poco.</div>
 <blockquote>«Que nadie me cante nada sin permiso.»<span>Lema de Leire en Hinge</span></blockquote>
-<div class="ad"><p class="k">Publicidad</p><strong>Estudio fotográfico «Cara Normal»</strong>Fotos de perfil que se parecen a ti. Sin ángulos y poses raras.</div>
+<div class="ad"><p class="k">Publicidad</p><strong>Estudio fotográfico "Fotos Normales"</strong>Fotos de perfil que se parecen a ti. Sin ángulos y poses raras.</div>
 <div class="num">0</div></div></div>
 
 <!-- 6 COTILLEO -->
