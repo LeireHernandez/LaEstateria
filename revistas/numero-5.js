@@ -106,7 +106,7 @@ window.REVISTAS.push({
 <h3>La conversación con su jefe que desencadenó todo</h3>
 <div class="play">
 <p class="st"><b>"No Te Quiero Ni Ver"</b></p>
-<p class="st"><br>Obra en un acto.</p>
+<p class="st">Obra en un acto.</p>
 <p class="st">Personajes: ALBERTO (jefe bromista) y LEIRE (empleada ilusionada).</p>
 <p><b>ALBERTO.</b> No vamos mañana a Beasain, lo han cancelado. Iremos seguramente en enero.</p>
 <p><b>LEIRE.</b> Pues entonces igual yo no puedo, se me acaba el contrato en enero.</p>
