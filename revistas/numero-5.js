@@ -42,7 +42,6 @@ window.REVISTAS.push({
 <div class="box"><b>Pregunta 2</b>¿Cómo se lo tomará Aitor si sale que no? ¿Y si sale que sí?</div>
 <div class="box"><b>Nivel de salseo</b>9 / 10. El 10 se reserva para el resultado.</div>
 <p class="small">Desde esta redacción se desea lo mejor para Aitor y para el bebé, sea cual sea el resultado. Se cotillea, pero con cariño.</p>
-<div class="ad"><p class="k">Publicidad</p><strong>Laboratorios "Sobre Cerrado"</strong>Porque la intriga se pasa antes con palomitas. Resultados: cuando toque.</div>
 <div class="num">0</div></div></div>
 
 <!-- 2b HERMANA -->
