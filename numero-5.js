@@ -171,14 +171,14 @@ window.REVISTAS.push({
 <div class="leaf"><div class="pg">
 <p class="k">Cultura · Crítica musical</p><h2>"Kevin McAlister": la barra y el des-concierto (jaja chiste musical)</h2><p class="sub">Por Leire Hernández, crítica musical</p>
 <p>Con la solemnidad que exige el oficio, esta crítica se ve obligada a abordar la última entrega de <b>Arde Bogotá</b>, "Kevin McAlister", publicada hace unos días. La pieza parece salida de la cabecera de un anime: resulta pegadiza, sí, pero de una cutrez difícilmente disimulable. La voz del cantante es, cabe reconocerlo, notable. La letra, en cambio, constituye un auténtico trauma lírico.</p>
-<p>El estribillo, que es un ataque directo a la prudencia, dice lo siguiente: Hoy alguien va a probar mi barra de metal, la que no se enfría jamas, siempre esta hirviendo. Y yo ahora quiero jugar a ser gigantes y pensar en horizontal. Una servidora, con toda la compostura de su cargo, se permite preguntar: ¿probar la barra de metal? ¿Es esa una forma digna de referirse al miembro viril? Ninguna sofisticación literaria salva la metáfora.</p>
+<p>El estribillo, que es un ataque directo a la prudencia, dice lo siguiente: "Hoy alguien va a probar mi barra de metal, la que no se enfría jamas, siempre esta hirviendo. Y ahora yo quiero jugar a ser gigantes, pensemos en horizontal, yo voy delante". Una servidora, con toda la compostura de su cargo, se permite preguntar: ¿Probar la barra de metal? ¿Es esa una forma digna de referirse al miembro viril? Ninguna sofisticación literaria salva la metáfora.</p>
 <p>Según se desprende, la canción relata la historia de Kevin McAlister, el de <i>Solo en casa</i>, quien celebra una fiesta y acaba retozando con alguien en la parte trasera.</p>
 <h3>Giro de guion</h3>
 <p>Esta crítica descubrió después que el tema pertenece en realidad a <b>Supersubmarina</b> y que Arde Bogotá le rinde tributo. Con la esperanza de que el original fuese mejor, lo escuchó con atención. Spoiler: <b>es peor</b>.</p>
 <div class="box"><b>Voz</b>Notable.</div>
 <div class="box"><b>Letra</b>Traumática.</div>
 <div class="box"><b>Capacidad de quedarse en la cabeza</b>Lamentablemente, altísima.</div>
-<p class="small">Nota de la crítica: se la ha podido oír tarareando el estribillo por los pasillos de su trabajo. La canción es mala, pero endiabladamente pegadiza.</p>
+<p class="small">Nota: se ha podido oír a Leire tarareando el estribillo por los pasillos de su trabajo. La canción es mala, pero endiabladamente pegadiza.</p>
 <div class="num">0</div></div></div>
 
 <!-- 11 TEST -->
@@ -186,20 +186,21 @@ window.REVISTAS.push({
 <p class="k">Pasatiempos · Test de personalidad</p><h2>¿Cuánto te pareces a Hugo Morales?</h2><p class="sub">Elige una respuesta en cada pregunta. Al terminar, resultado.</p>
 <div data-puzzle="quiz" data-quiz='{"q":[
 ["Llegas tarde a una cita muy esperada:",[["Lo primero que haces es pedir perdón.","l"],["No pides perdón. Si acaso, culpas al transporte público.","h"],["Pides perdón, pero a medias y con excusas.","n"]]],
-["Una amiga solo quiere ver las luces de Irun. Tú…",[["La llevas a hacer tus recados a Correos (aburridísimo).","h"],["Haces el recado y, si queda tiempo, miráis las luces.","n"],["Vais a ver las luces de Irun, que es lo que quería.","l"]]],
-["Tu hora ideal para quedar es…",[["Las 18:00, ni tan pronto ni tan tarde.","n"],["Las 16:30, así queda tarde por delante.","l"],["Las 19:00, que estoy muy ocupado y luego llego tardísimo a casa.","h"]]],
-["Juegas un partido de balonmano y alguien quiere ir. ¿Quién debe dar el primer paso?",[["Quien quiera ir: que se autoinvite, eso tiene que salir de uno.","h"],["Pregunto un simple «¿voy?» y listo.","n"],["Quien juega: es SU partido y debería invitar. Yo estoy dispuesta, pero por respeto no me autoinvito.","l"]]],
-["Tu música favorita es…",[["Metrika, SFDK y música francesa.","h"],["Paul Alone, Arde Bogotá y Teddy Swims.","l"],["Melendi, el de antes (el de ahora, no).","n"]]],
+["Quieres liarte con alguien, Tú...:",[["Lo llamas liarse.","l"],["Lo llamas besito.","h"],["No te besas con nadie, eres asexual.","n"]]],
+["Una amiga solo quiere ver las luces de Irun. Tú…",[["La llevas a hacer tus recados a Correos.","h"],["En vez de ir a ver las luces, decido proponerle ir a mi garaje a hacer maldades.","n"],["Vais a ver las luces de Irun, que es lo que quería, con los recados hechos antes por respeto.","l"]]],
+["Tu hora ideal para quedar es…",[["Las 18:00, ni tan pronto ni tan tarde.","n"],["Las 16:30, así queda tarde por delante.","l"],["Las 19:00, que estoy muy ocupado (es mentira).","h"]]],
+["Juegas un partido de balonmano y alguien quiere ir. ¿Quién debe dar el primer paso?",[["Quien quiera ir: que se autoinvite sin respeto al civismo, eso tiene que salir de uno.","h"],["No tengo amigos.","n"],["Quien juega: es SU partido y debería invitar a quien quiera. Yo estoy dispuest@, pero por respeto no me autoinvito, porque quizás quiere invitar a otras personas.","l"]]],
+["Tu música favorita es…",[["Metrika, SFDK y música rara francesa de un artista que te tirarías.","h"],["Paul Alone, Arde Bogotá y Teddy Swims, artistas que me tiraría.","l"],["Melendi, el de antes (el de ahora, no).","n"]]],
 ["Irun es una ciudad…",[["Fea.","l"],["De una belleza media.","h"],["Preciosa, sin duda.","n"]]],
 ["En cuanto a películas…",[["Tengo una lista de películas que debo ver y les pongo nota.","h"],["Pelis malas de amor, Marvel y Disney.","l"],["Lo que salga en la tele.","n"]]],
 ["Una amiga está libre este finde y quiere verte:",[["Quedas con ella y, por Navidad, le compras unos calcetines chulos.","l"],["Quedáis si encaja con tu agenda.","n"],["Te vas a Logroño, la abandonas y de calcetines, nada.","h"]]]
-],"r":{"h":"Qué pena que te parezcas a Hugo Morales. No tienes remedio.","m":"Te pareces un poco a Hugo, pero te puedes salvar. Aún estás a tiempo.","l":"¡Eres maravillosa! Te pareces a Leire y eso solo puede ser una buena noticia."}}'></div>
+],"r":{"h":"Qué pena que te parezcas a Hugo Morales. No tienes remedio.","m":"Te pareces un poco a Hugo, pero te puedes salvar. Aún estás a tiempo.","l":"¡Eres maravillos@! Te pareces a Leire y eso solo puede ser una buena noticia."}}'></div>
 <div class="num">0</div></div></div>
 
 <!-- 12 CONTRAPORTADA -->
 <div class="leaf"><div class="pg cover" style="background:#5a3e6b;text-align:center;align-items:center;justify-content:center">
 <svg width="150" height="60" viewBox="0 0 150 60"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M14 6h122a10 10 0 0 1 10 10v22a10 10 0 0 1-10 10H48l-16 10V48H14A10 10 0 0 1 4 38V16A10 10 0 0 1 14 6z"/></g><text x="75" y="35" font-family="Georgia,serif" font-weight="700" font-size="22" text-anchor="middle" fill="currentColor">¿Hola?</text></svg>
-<p style="font:italic 24px/1.3 Georgia,serif;margin:18px 0 10px">¿Hola? ¿Hugo? ¿Hay alguien?</p>
+<p style="font:italic 24px/1.3 Georgia,serif;margin:18px 0 10px">¿Hola? ¿Hugo? ¿Hay alguien? Me tienes abandonada...</p>
 <p class="small" style="color:#d9c9e6">Editado con cariño por Leire Hernández para Hugo Morales.</p>
 </div></div>
 `
