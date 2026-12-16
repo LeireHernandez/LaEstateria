@@ -159,7 +159,7 @@ window.REVISTAS.push({
 
 <!-- 9 RESTAURANTE -->
 <div class="leaf"><div class="pg" style="text-align:center">
-<p class="k">Publicidad · Gastronomía</p><h2>Restaurante "Lego" (LEire + huGO)</h2><p class="sub">Cocina de autor. Deudas de autor.</p>
+<p class="k">Publicidad · Gastronomía</p><h2>Restaurante "Lego" (<b>Le</b>ire + Hu<b>go</b>)</h2><p class="sub">Cocina de autor.</p>
 <h3>Menú de cine</h3>
 <div class="box"><b>Sesión "La Bella y la Bestia"</b>Galletas de chocolate, palomitas y chocolate caliente. Sin consumir: siguen en casa de Leire, esperando a que alguien se los coma.</div>
 <h3>Plato principal</h3>
