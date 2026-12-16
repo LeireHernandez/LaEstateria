@@ -63,7 +63,9 @@ window.REVISTAS.push({
 <p>Mis amigos, en modo bobos, me preguntaron quién era. Cuando se alejó, les señalé quién era y les pedí que dejaran el tema. Spoiler: <b>no lo hicieron</b>.</p>
 <h3>Segunda parte: el Fnac</h3>
 <p>Más tarde se puso a llover y nos metimos en el Fnac. Me alejé un segundo para mirar un libro que me llamó la atención. Fui a cogerlo y alguien más también. Me giré para decirle que lo cogiera él, que yo cogería el de abajo y, sorpresa, sorpresa: <b>era Carlos</b>. Me dijo "¡Hombre!" y yo solo le sonreí, le puse la mano en el hombro y me fui. Me arrepiento un poquito, porque desde fuera mi huida fue <b>bastante patética</b>.</p>
-<p>Luego hablamos por WhatsApp. Todo ok, ya no hay mal rollo entre nosotros. La conversación acabó conmigo deseándole suerte en todo. ¡Así que, guay!</p>
+<p>Corrí hacia mis amigos y les conté lo sucedido. Ellos decidieron que era buena idea buscarle por todo el establecimiento, lo cual me pareció fatal y me enfadé. Al cabo de un rato, volvieron a aparecer diciendo que no lo habían encontrado. ¿Lo malo? Que Carlos estaba JUSTO DETRÁS. Espero que Carlos no pensase que hablábamos de él, porque qué vergüenza. Y menuda falta de respeto por parte de mis amigos, parecían la Inquisición española... Al menos luego me pidieron perdón.</p>
+
+<p>Luego Carlos y yo hablamos por WhatsApp. Todo ok, ya no hay mal rollo entre nosotros. La conversación acabó conmigo deseándole suerte en todo. ¡Así que, guay!</p>
 <div class="box"><b>Elegancia de la huida</b>2 / 10.</div>
 <div class="box"><b>Mal rollo restante</b>0 / 10.</div>
 <div class="num">0</div></div></div>
