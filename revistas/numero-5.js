@@ -100,8 +100,9 @@ window.REVISTAS.push({
 <div class="leaf"><div class="pg">
 <p class="k">Economía y empleo · Última hora</p><h2>Leire, indefinida: ¡lo ha conseguido!</h2><p class="sub">Oficialmente, a partir de enero</p>
 <p>Han renovado a Leire en el trabajo: <b>a partir de enero es indefinida</b>. Todo ha sido porque le han atrasado la visita a <b>CAF Beasain</b> (Leire iba a ver trenes, las instalaciones, cómo hacen los tests...), pero, como es época de Navidad y nadie quiere trabajar, hasta enero nada.</p>
-<div data-puzzle="confetti" style="text-align:center;margin:6px 0 14px"><svg class="ill arrow" width="46" height="56" viewBox="0 0 46 56"><g fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M23 4v40M8 30l15 16 15-16"/></g></svg><button class="pz cfb">Pulsar para celebrarlo</button></div>
 <p class="small">Leire no ha firmado nada aún, pero se espera su fichaje en los próximos días.</p>
+
+<div data-puzzle="confetti" style="text-align:center;margin:6px 0 14px"><svg class="ill arrow" width="46" height="56" viewBox="0 0 46 56"><g fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M23 4v40M8 30l15 16 15-16"/></g></svg><button class="pz cfb">Pulsar para celebrarlo</button></div>
 <h3>La conversación con su jefe que desencadenó todo</h3>
 <div class="play">
 <p class="st"><b>«NO TE QUIERO NI VER»</b><br>Obra en un acto. Personajes: ALBERTO (jefe, con botas rojas de cowboy) y LEIRE (ilusionada).</p>
