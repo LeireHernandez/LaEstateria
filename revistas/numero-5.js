@@ -105,7 +105,9 @@ window.REVISTAS.push({
 <div data-puzzle="confetti" style="text-align:center;margin:6px 0 14px"><svg class="ill arrow" width="46" height="56" viewBox="0 0 46 56"><g fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M23 4v40M8 30l15 16 15-16"/></g></svg><button class="pz cfb">Pulsar para celebrarlo</button></div>
 <h3>La conversación con su jefe que desencadenó todo</h3>
 <div class="play">
-<p class="st"><b>"No Te Quiero Ni Ver"</b><br>Obra en un acto. Personajes: ALBERTO (jefe bromista) y LEIRE (empleada ilusionada).</p>
+<p class="st"><b>"No Te Quiero Ni Ver"</b></p>
+<p class="st"><br>Obra en un acto.</p>
+<p class="st">Personajes: ALBERTO (jefe bromista) y LEIRE (empleada ilusionada).</p>
 <p><b>ALBERTO.</b> No vamos mañana a Beasain, lo han cancelado. Iremos seguramente en enero.</p>
 <p><b>LEIRE.</b> Pues entonces igual yo no puedo, se me acaba el contrato en enero.</p>
 <p><b>ALBERTO.</b> Ah, joder, no me acordaba. ¿Qué día?</p>
