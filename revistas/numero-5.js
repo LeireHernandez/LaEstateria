@@ -24,7 +24,7 @@ window.REVISTAS.push({
 <div class="box"><b>Paso 1</b>Ponte cómodo.</div>
 <div class="box"><b>Paso 2</b>Ten a mano un chocolate caliente. Lo vas a necesitar.</div>
 <div class="box"><b>Paso 3</b>Prepárate: este número trae drama, confeti, salseo y una barra de metal.</div>
-<blockquote>«Calidad ante todo. Y drama, también.»<span>Lema de la redacción</span></blockquote>
+<blockquote>"Calidad ante todo. Y drama, también."<span>Lema de la redacción</span></blockquote>
 <div class="ad"><p class="k">Comparativa objetiva</p><strong>Esta revista vs. Diario Pajarito</strong>Titulares: brillantes vs. mediocres. Calidad: máxima vs. inexistente.<br><small>*Estudio realizado, redactado y aprobado por la directora.</small></div>
 <div class="num">0</div></div></div>
 
@@ -36,7 +36,7 @@ window.REVISTAS.push({
 <p>Para quien se haya perdido la serie: Aitor, con casi 40 años, se casó con una chica latinoamericana de mi edad por temas de papeles. Al año se separaron: no eran compatibles y él no estaba listo para una vida de responsabilidades. Acabaron un poco mal, pero siguieron viéndose y liándose, y ella acabó embarazada.</p>
 <p>Decidieron abortar y seguir cada uno por su lado. Pero, después de hablar con su familia, ella cambió de opinión. Aitor se enfadó, aunque lo aceptó, porque la decisión era de ella. Ahora estaba asustado, pero feliz. El bebé nacerá más o menos en <b>marzo-abril</b>.</p>
 <h3>Y ahora, el giro</h3>
-<p>Justo cuando parecía que la historia ya tenía final, llega el <b>cliffhanger</b>test de paternidad. Toda la familia espera, con el móvil en la mano, y esta redacción también. Con el culebrón que hay montado, ya no sabemos si estamos ante una familia o ante una telenovela de sobremesa.</p>
+<p>Justo cuando parecía que la historia ya tenía final, llega el <b>test de paternidad</b>. Toda la familia espera, con el móvil en la mano, y esta redacción también. Con el culebrón que hay montado, ya no sabemos si estamos ante una familia o ante una telenovela de sobremesa.</p>
 <h3>Las preguntas que nadie se atreve a hacer</h3>
 <div class="box"><b>Pregunta 1</b>¿Por qué ahora, a pocos meses del parto? Misterio.</div>
 <div class="box"><b>Pregunta 2</b>¿Cómo se lo tomará Aitor si sale que no? ¿Y si sale que sí?</div>
